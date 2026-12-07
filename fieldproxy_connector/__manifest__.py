@@ -1,7 +1,7 @@
 # Part of Fieldproxy Connector. License LGPL-3 (see LICENSE file).
 {
     "name": "Fieldproxy Connector",
-    "version": "18.0.1.0.0",
+    "version": "19.0.1.0.0",
     "summary": "Send Odoo sales orders, tickets and tasks to Fieldproxy "
                "field service dispatch with one click",
     "author": "Fieldproxy",
