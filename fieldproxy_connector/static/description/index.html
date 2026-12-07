@@ -1,0 +1,91 @@
+<section class="container" style="max-width:1080px;padding:24px 16px;font-family:inherit">
+
+  <div class="row align-items-center" style="margin-bottom:32px">
+    <div class="col-md-7">
+      <p style="color:#f26522;font-weight:700;letter-spacing:.08em;font-size:14px;margin:0 0 8px">FIELD SERVICE DISPATCH FOR ODOO</p>
+      <h1 style="color:#05145c;font-weight:800;font-size:34px;line-height:1.2;margin:0 0 16px">Send Odoo sales orders, tickets and tasks to your field technicians in one click</h1>
+      <p style="font-size:17px;color:#44546f;margin:0 0 16px">Fieldproxy Connector adds a <b>Send to Fieldproxy</b> button to Odoo Sales orders, Project and Field Service tasks, and Helpdesk tickets. Fieldproxy turns the record into a job, ranks technicians by drive time, skill, workload and shift, and runs the visit on the technician's phone. A note lands back in the record's chatter.</p>
+      <p style="font-size:15px;color:#626f86;margin:0">Free. LGPL-3. Works with Odoo Community and Enterprise, 17.0, 18.0 and 19.0. Needs a Fieldproxy account.</p>
+    </div>
+    <div class="col-md-5 text-center">
+      <img src="icon.png" alt="Fieldproxy Connector icon" style="width:180px;max-width:100%;border-radius:36px"/>
+    </div>
+  </div>
+
+  <img src="main_screenshot.png" alt="Send to Fieldproxy button on an Odoo sales order, with the chatter note posted after sending (example data)" class="img-fluid" style="border:1px solid #e3e8f2;border-radius:12px;margin-bottom:8px"/>
+  <p class="text-center" style="font-size:13px;color:#8590a2;margin-bottom:40px">Example data. The button on a sales order, and the note posted after Fieldproxy accepted it.</p>
+
+  <h2 style="color:#05145c;font-weight:800;font-size:26px;margin:0 0 16px">Who it is for</h2>
+  <div class="row" style="margin-bottom:32px">
+    <div class="col-md-4" style="margin-bottom:16px"><div style="border:1px solid #e3e8f2;border-radius:12px;padding:18px;height:100%">
+      <h3 style="font-size:17px;font-weight:700;color:#172b4d;margin:0 0 8px">Service companies that sell in Odoo</h3>
+      <p style="color:#44546f;margin:0">HVAC, electrical, plumbing, facilities, security, equipment and appliance service teams whose quotes, orders and contracts live in Odoo Sales.</p></div></div>
+    <div class="col-md-4" style="margin-bottom:16px"><div style="border:1px solid #e3e8f2;border-radius:12px;padding:18px;height:100%">
+      <h3 style="font-size:17px;font-weight:700;color:#172b4d;margin:0 0 8px">Support desks that send people on site</h3>
+      <p style="color:#44546f;margin:0">Helpdesk teams that sometimes need a technician at the customer's address: break-fix, installs, inspections and warranty visits.</p></div></div>
+    <div class="col-md-4" style="margin-bottom:16px"><div style="border:1px solid #e3e8f2;border-radius:12px;padding:18px;height:100%">
+      <h3 style="font-size:17px;font-weight:700;color:#172b4d;margin:0 0 8px">Teams outgrowing manual scheduling</h3>
+      <p style="color:#44546f;margin:0">Dispatchers who copy addresses from Odoo into spreadsheets, group chats or a second tool and call technicians one by one.</p></div></div>
+  </div>
+
+  <h2 style="color:#05145c;font-weight:800;font-size:26px;margin:0 0 16px">How it works</h2>
+  <ol style="font-size:16px;color:#44546f;padding-left:22px;margin-bottom:24px">
+    <li style="margin-bottom:10px"><b style="color:#172b4d">Connect once.</b> An administrator opens <b>Settings &gt; Fieldproxy</b> and enters your Fieldproxy host, webhook path and webhook key. Your Fieldproxy team gives you these values.</li>
+    <li style="margin-bottom:10px"><b style="color:#172b4d">Click Send to Fieldproxy.</b> The button sits in the header of sales orders, project and field service tasks, and helpdesk tickets (Helpdesk and Field Service are Odoo Enterprise apps; the button appears when they are installed).</li>
+    <li style="margin-bottom:10px"><b style="color:#172b4d">Fieldproxy creates the job.</b> Customer, site address, contact details, description and order lines arrive as one job. Your Fieldproxy automation decides job type, priority and checklist.</li>
+    <li style="margin-bottom:10px"><b style="color:#172b4d">The right technician is picked.</b> Fieldproxy ranks technicians by drive time, skills, current workload and shift, then assigns or offers the job to your dispatcher.</li>
+    <li style="margin-bottom:10px"><b style="color:#172b4d">The visit runs on the phone app.</b> Geofenced check-in, checklists, photos, customer signature, and offline mode for basements and plant rooms.</li>
+    <li style="margin-bottom:10px"><b style="color:#172b4d">Odoo shows it was sent.</b> The record gets the internal note "Sent to Fieldproxy for dispatch." Deeper write-back (visit status, report PDF, time and parts) is set up with you per account.</li>
+  </ol>
+
+  <div class="row" style="margin-bottom:40px">
+    <div class="col-md-6" style="margin-bottom:16px">
+      <img src="screenshot_settings.png" alt="Settings, Fieldproxy section with host, webhook path and webhook key (example data)" class="img-fluid" style="border:1px solid #e3e8f2;border-radius:12px"/>
+      <p class="text-center" style="font-size:13px;color:#8590a2">Settings &gt; Fieldproxy (example values). The saved key is never shown again.</p>
+    </div>
+    <div class="col-md-6" style="margin-bottom:16px">
+      <img src="screenshot_flow.png" alt="From an Odoo record to a Fieldproxy job and a technician visit (example data)" class="img-fluid" style="border:1px solid #e3e8f2;border-radius:12px"/>
+      <p class="text-center" style="font-size:13px;color:#8590a2">From the Odoo record to the technician's phone (example data).</p>
+    </div>
+  </div>
+
+  <h2 style="color:#05145c;font-weight:800;font-size:26px;margin:0 0 16px">What is sent</h2>
+  <div class="table-responsive" style="margin-bottom:32px">
+    <table class="table table-bordered" style="font-size:15px">
+      <thead style="background:#f4f6fb"><tr><th>Odoo record</th><th>Fields sent to Fieldproxy</th></tr></thead>
+      <tbody>
+        <tr><td><b>Sales order</b> (Sales)</td><td>Order number, customer reference, status, order and delivery dates, salesperson, terms, totals and currency, customer and delivery address with email and phone, order lines (product, code, description, quantity, unit, price) and section/note lines.</td></tr>
+        <tr><td><b>Task</b> (Project, Field Service)</td><td>Task name, project, stage, priority, planned dates and deadline, assignees, tags, description, customer with address, linked sales order, and whether it is a Field Service task.</td></tr>
+        <tr><td><b>Ticket</b> (Helpdesk)</td><td>Ticket name and reference, team, stage, priority, type, assigned user, tags, description, customer name, email, phone and address.</td></tr>
+        <tr><td><b>Every record</b></td><td>Odoo model, record id, a link back to the record, your company name, and the name and email of the user who clicked the button.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h2 style="color:#05145c;font-weight:800;font-size:26px;margin:0 0 16px">Data and privacy</h2>
+  <ul style="font-size:16px;color:#44546f;padding-left:22px;margin-bottom:32px">
+    <li style="margin-bottom:8px"><b style="color:#172b4d">Sent only on a click.</b> Nothing leaves Odoo in the background. A record is sent only when a user clicks Send to Fieldproxy on it.</li>
+    <li style="margin-bottom:8px"><b style="color:#172b4d">Server to server, over HTTPS.</b> Your Odoo server posts the record as JSON to your own Fieldproxy webhook. The host must end with .fieldproxy.ai, so records cannot be redirected elsewhere.</li>
+    <li style="margin-bottom:8px"><b style="color:#172b4d">The key stays on the server.</b> The webhook key is stored as a system parameter that only administrators can read. It is never sent to the browser, never shown again after saving, and never written to logs.</li>
+    <li style="margin-bottom:8px"><b style="color:#172b4d">Only the fields listed above.</b> No attachments, invoices, payments or other records are sent.</li>
+    <li style="margin-bottom:8px"><b style="color:#172b4d">Your Fieldproxy account holds the job.</b> Fieldproxy processes it under its privacy policy: www.fieldproxy.ai/privacy-policy</li>
+  </ul>
+
+  <h2 style="color:#05145c;font-weight:800;font-size:26px;margin:0 0 16px">Setup</h2>
+  <ol style="font-size:16px;color:#44546f;padding-left:22px;margin-bottom:32px">
+    <li style="margin-bottom:8px">Install <b>Fieldproxy Connector</b>. The Sales, Project and Helpdesk parts install on their own when those apps are present.</li>
+    <li style="margin-bottom:8px">In Fieldproxy, your team creates an automation rule with a webhook trigger. It gives you the host, the webhook path (/automation/hooks/&lt;org&gt;/&lt;rule id&gt;) and the webhook key.</li>
+    <li style="margin-bottom:8px">In Odoo, open <b>Settings &gt; Fieldproxy</b>, paste the three values, add your dashboard link if you like, and save.</li>
+    <li style="margin-bottom:8px">Open a sales order, task or ticket and click <b>Send to Fieldproxy</b>. If something is wrong, the message says what (wrong key, unknown path, Fieldproxy unreachable) and nothing is logged on the record.</li>
+  </ol>
+
+  <h2 style="color:#05145c;font-weight:800;font-size:26px;margin:0 0 16px">Requirements and pricing</h2>
+  <p style="font-size:16px;color:#44546f;margin-bottom:8px">This module is free. A Fieldproxy account is needed to receive and dispatch jobs; plans are listed at www.fieldproxy.ai/pricing. Guide for this integration: www.fieldproxy.ai/integrations/odoo</p>
+  <p style="font-size:16px;color:#44546f;margin-bottom:32px">Odoo 17.0, 18.0 or 19.0, Community or Enterprise, on Odoo.sh or on premise. Odoo Online (SaaS) does not allow third-party modules.</p>
+
+  <div style="background:#05145c;border-radius:14px;padding:24px;color:#fff">
+    <h2 style="font-weight:800;font-size:22px;margin:0 0 8px;color:#fff">Questions or help with setup</h2>
+    <p style="margin:0;font-size:16px;color:#dfe5ff">Email <a href="mailto:swaroop@fieldproxy.com" style="color:#ffb27a">swaroop@fieldproxy.com</a>. We set up the Fieldproxy side with you, including what gets written back to Odoo.</p>
+  </div>
+
+</section>

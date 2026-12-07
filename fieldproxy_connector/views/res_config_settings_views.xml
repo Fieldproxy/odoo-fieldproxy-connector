@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Part of Fieldproxy Connector. License LGPL-3 (see LICENSE file). -->
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.fieldproxy</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="95"/>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app data-string="Fieldproxy" string="Fieldproxy" name="fieldproxy_connector"
+                     logo="/fieldproxy_connector/static/description/icon.png" groups="base.group_system">
+                    <block title="Fieldproxy dispatch" id="fieldproxy_connection">
+                        <setting id="fieldproxy_webhook" string="Webhook" class="col-12 col-lg-12"
+                                 help="Where the Send to Fieldproxy button posts records. Your Fieldproxy team gives you these values.">
+                            <div class="content-group mt16" style="max-width: 640px;">
+                                <label for="fieldproxy_host" class="o_light_label"/>
+                                <field name="fieldproxy_host" class="w-100 mb-3" placeholder="yourcompany.fieldproxy.ai"/>
+                                <label for="fieldproxy_webhook_path" class="o_light_label"/>
+                                <field name="fieldproxy_webhook_path" class="w-100 mb-3" placeholder="/automation/hooks/yourorg/12"/>
+                                <label for="fieldproxy_webhook_key" class="o_light_label"/>
+                                <field name="fieldproxy_webhook_key" class="w-100" password="True"
+                                       placeholder="Paste a new key, or leave empty to keep the saved one"/>
+                                <field name="fieldproxy_key_saved" invisible="1"/>
+                                <div class="mt-2">
+                                    <span class="text-success" invisible="not fieldproxy_key_saved"><i class="fa fa-lock me-1"/>A webhook key is saved. It is never shown again.</span>
+                                    <span class="text-muted" invisible="fieldproxy_key_saved">No webhook key saved yet.</span>
+                                    <button name="action_fieldproxy_clear_key" type="object" string="Remove saved key"
+                                            class="btn-link ms-2" icon="fa-trash" invisible="not fieldproxy_key_saved"
+                                            confirm="Remove the saved webhook key? Send to Fieldproxy stops working until a new key is saved."/>
+                                </div>
+                                <label for="fieldproxy_dashboard_url" class="o_light_label mt-3"/>
+                                <field name="fieldproxy_dashboard_url" class="w-100" placeholder="https://yourcompany.fieldproxy.ai" widget="url"/>
+                            </div>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+
+    <record id="action_fieldproxy_config" model="ir.actions.act_window">
+        <field name="name">Fieldproxy</field>
+        <field name="res_model">res.config.settings</field>
+        <field name="view_mode">form</field>
+        <field name="target">inline</field>
+        <field name="context">{'module': 'fieldproxy_connector', 'bin_size': False}</field>
+    </record>
+
+    <menuitem id="menu_fieldproxy_config" name="Fieldproxy"
+              parent="base.menu_administration" sequence="90"
+              action="action_fieldproxy_config" groups="base.group_system"/>
+</odoo>

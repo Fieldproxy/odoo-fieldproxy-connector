@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Part of Fieldproxy Connector. License LGPL-3 (see LICENSE file). -->
+<odoo>
+    <record id="helpdesk_ticket_form_fieldproxy" model="ir.ui.view">
+        <field name="name">helpdesk.ticket.form.fieldproxy</field>
+        <field name="model">helpdesk.ticket</field>
+        <field name="inherit_id" ref="helpdesk.helpdesk_ticket_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="action_send_to_fieldproxy" type="object" string="Send to Fieldproxy"
+                        icon="fa-truck" groups="base.group_user"
+                        help="Send this record to Fieldproxy to schedule and dispatch a technician"/>
+            </xpath>
+        </field>
+    </record>
+</odoo>
