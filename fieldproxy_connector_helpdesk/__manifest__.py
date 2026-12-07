@@ -1,7 +1,7 @@
 # Part of Fieldproxy Connector. License LGPL-3 (see LICENSE file).
 {
     "name": "Fieldproxy Connector - Helpdesk",
-    "version": "18.0.1.0.0",
+    "version": "17.0.1.0.0",
     "summary": "Send to Fieldproxy button on Helpdesk tickets",
     "author": "Fieldproxy",
     "website": "https://www.fieldproxy.ai/integrations/odoo",
